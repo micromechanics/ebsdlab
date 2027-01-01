@@ -14,7 +14,7 @@ kiwisolver==1.5.1
     # via matplotlib
 matplotlib==3.11.2
     # via ebsdlab (setup.cfg)
-numpy==2.5.5
+numpy==2.6.0
     # via
     #   contourpy
     #   ebsdlab (setup.cfg)
@@ -24,7 +24,7 @@ packaging==26.4
     # via matplotlib
 pillow==13.0.0
     # via matplotlib
-pyparsing==3.3.3
+pyparsing==3.3.4
     # via matplotlib
 python-dateutil==4.0.0
     # via matplotlib
