@@ -8,7 +8,7 @@ alabaster==1.0.0
     # via sphinx
 ast-serialize==0.13.1
     # via mypy
-astroid==4.3.4
+astroid==4.4.2
     # via pylint
 asttokens==3.0.2
     # via stack-data
@@ -40,15 +40,15 @@ contourpy==1.4.0
     # via matplotlib
 cycler==0.12.1
     # via matplotlib
-debugpy==1.8.22
+debugpy==1.8.23
     # via ipykernel
 defusedxml==0.7.1
     # via nbconvert
 dill==0.4.1
     # via pylint
-distlib==0.4.4
+distlib==0.4.5
     # via virtualenv
-docutils==0.23.1
+docutils==0.23.2
     # via
     #   sphinx
     #   sphinx-tabs
@@ -56,7 +56,7 @@ executing==2.3.0
     # via stack-data
 fastjsonschema==2.22.3
     # via nbformat
-filelock==4.3.2
+filelock==4.7.0
     # via
     #   python-discovery
     #   virtualenv
@@ -66,9 +66,9 @@ h5py==3.16.0
     # via ebsdlab (setup.cfg)
 identify==2.6.20
     # via pre-commit
-idna==3.20
+idna==3.22
     # via requests
-imagesize==2.0.1
+imagesize==2.0.2
     # via sphinx
 iniconfig==2.3.1
     # via pytest
@@ -79,7 +79,7 @@ ipython==9.19.1
     #   ipykernel
     #   ipywidgets
     #   jupyter-sphinx
-ipython-pygments-lexers==1.1.1
+ipython-pygments-lexers==1.2.0
     # via ipython
 ipywidgets==8.1.9
     # via jupyter-sphinx
@@ -87,7 +87,7 @@ isort==9.0.2
     # via
     #   ebsdlab (setup.cfg)
     #   pylint
-jedi==0.20.1
+jedi==0.20.2
     # via ipython
 jinja2==3.1.6
     # via
@@ -135,7 +135,7 @@ mccabe==0.7.0
     # via pylint
 mistune==3.4.0
     # via nbconvert
-mypy==2.4.1
+mypy==2.5.0
     # via ebsdlab (setup.cfg)
 mypy-extensions==1.2.0
     # via
@@ -143,7 +143,7 @@ mypy-extensions==1.2.0
     #   mypy
 nbclient==0.11.0
     # via nbconvert
-nbconvert==7.17.2
+nbconvert==7.18.0
     # via jupyter-sphinx
 nbformat==5.11.1
     # via
@@ -154,7 +154,7 @@ nest-asyncio2==1.7.4
     # via ipykernel
 nodeenv==1.12.0
     # via pre-commit
-numpy==2.5.5
+numpy==2.6.0
     # via
     #   contourpy
     #   ebsdlab (setup.cfg)
@@ -174,7 +174,7 @@ packaging==26.4
     #   wheel
 pandocfilters==1.5.1
     # via nbconvert
-parso==0.8.7
+parso==0.8.8
     # via jedi
 pathspec==1.1.1
     # via mypy
@@ -188,7 +188,7 @@ pillow==13.0.0
     #   pytest-mpl
 pip-tools==7.7.0
     # via ebsdlab (setup.cfg)
-platformdirs==4.14.9
+platformdirs==4.16.0
     # via
     #   jupyter-core
     #   pylint
@@ -205,7 +205,7 @@ ptyprocess==0.7.0
     # via pexpect
 pure-eval==0.2.4
     # via stack-data
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   ipython
     #   ipython-pygments-lexers
@@ -213,9 +213,9 @@ pygments==2.21.0
     #   pytest
     #   sphinx
     #   sphinx-tabs
-pylint==4.1.4
+pylint==4.2.1
     # via ebsdlab (setup.cfg)
-pyparsing==3.3.3
+pyparsing==3.3.4
     # via matplotlib
 pyproject-hooks==1.3.3
     # via
@@ -231,9 +231,9 @@ python-dateutil==4.0.0
     # via
     #   jupyter-client
     #   matplotlib
-python-discovery==1.9.8
+python-discovery==1.9.16
     # via virtualenv
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via pre-commit
 pyzmq==27.3.0
     # via
@@ -247,7 +247,7 @@ requests==2.34.2
     # via sphinx
 roman-numerals==4.1.0
     # via sphinx
-rpds-py==2026.9.1
+rpds-py==2026.12.2
     # via
     #   jsonschema
     #   referencing
@@ -255,9 +255,9 @@ scipy==1.18.1
     # via ebsdlab (setup.cfg)
 six==1.17.0
     # via python-dateutil
-snowballstemmer==3.1.1
+snowballstemmer==3.2.1
     # via sphinx
-soupsieve==4.1.3
+soupsieve==4.1.6
     # via beautifulsoup4
 sphinx==9.2.0
     # via
@@ -285,7 +285,7 @@ tinycss2==1.5.1
     # via bleach
 tomlkit==0.15.3
     # via pylint
-tornado==6.6.1
+tornado==6.6.2
     # via
     #   ipykernel
     #   jupyter-client
@@ -307,11 +307,11 @@ typing-extensions==4.16.0
     #   mypy
 tzdata==2026.6
     # via python-dateutil
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
-virtualenv==21.15.14
+virtualenv==21.19.0
     # via pre-commit
-wcwidth==0.9.5
+wcwidth==0.9.6
     # via prompt-toolkit
 webencodings==0.6.1
     # via
